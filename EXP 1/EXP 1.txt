@@ -1,0 +1,158 @@
+Microsoft Windows [Version 10.0.26200.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Veear>ipconfig
+
+Windows IP Configuration
+
+
+Unknown adapter Twingate:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Link-local IPv6 Address . . . . . : fe80::4857:da72:487c:a9fa%17
+   IPv4 Address. . . . . . . . . . . : 192.168.137.254
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.137.1
+
+C:\Users\Veear>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-CGAEO43D
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter Twingate:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Twingate TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-07-A5-DA-84
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #3
+   Physical Address. . . . . . . . . : 80-B6-55-6A-68-C9
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #4
+   Physical Address. . . . . . . . . : 82-B6-55-6A-68-C8
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : mshome.net
+   Description . . . . . . . . . . . : Intel(R) Wireless-AC 9560
+   Physical Address. . . . . . . . . : 80-B6-55-6A-68-C8
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::4857:da72:487c:a9fa%17(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.137.254(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 30 December 2026 12:42:43
+   Lease Expires . . . . . . . . . . : 06 January 2027 13:46:47
+   Default Gateway . . . . . . . . . : 192.168.137.1
+   DHCP Server . . . . . . . . . . . : 192.168.137.1
+   DHCPv6 IAID . . . . . . . . . . . : 192984661
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-29-54-96-62-80-B6-55-6A-68-C8
+   DNS Servers . . . . . . . . . . . : fe80::e230:2b66:9038:25a1%17
+                                       192.168.137.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+   Connection-specific DNS Suffix Search List :
+                                       mshome.net
+
+C:\Users\Veear>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Veear> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Veear>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=82ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=90ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=65ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=50ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 50ms, Maximum = 90ms, Average = 71ms
+
+C:\Users\Veear>nslookup google.com
+Server:  WILSONRAJ
+Address:  fe80::e230:2b66:9038:25a1
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::64
+          2404:6800:4000:101f::8a
+          2404:6800:4000:101f::66
+          2404:6800:4000:101f::8b
+          142.250.207.142
+
+
+C:\Users\Veear>tracert google.com
+
+Tracing route to google.com [142.250.207.142]
+over a maximum of 30 hops:
+
+  1   472 ms     *       28 ms  WILSONRAJ.mshome.net [192.168.137.1]
+  2  WILSONRAJ.mshome.net [192.168.137.1]  reports: Destination net unreachable.
+
+Trace complete.
+
+C:\Users\Veear>getmac
+
+Physical Address    Transport Name                              
+=================== ==========================================================
+00-FF-07-A5-DA-84   Media disconnected                          
+80-B6-55-6A-68-C8   \Device\Tcpip_{C8FF29E8-F153-4F02-963E-C904BED7862D}
+
+C:\Users\Veear>
